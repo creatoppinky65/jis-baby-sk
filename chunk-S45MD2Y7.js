@@ -1,1 +1,0 @@
-import{pa as t}from"./chunk-K65QWNPE.js";import{Ab as r,la as i}from"./chunk-56OYAF3H.js";var m=class n{_i18n=i(t);transform(e){return e==null||e===""?this._i18n.t().common.emptyValue:e}static \u0275fac=function(p){return new(p||n)};static \u0275pipe=r({name:"emptyValue",type:n,pure:!0})};export{m as a};

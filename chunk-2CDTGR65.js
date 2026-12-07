@@ -1,0 +1,1 @@
+var i=/^[0-9]{4,6}[A-Z]?$/,n={\u80A1\u7968:"stock",ETF:"etf",\u50B5\u5238ETF:"bondEtf"};function e(r,t){return t&&n[t]?n[t]:/^00[0-9]+B$/.test(r)?"bondEtf":r.startsWith("00")?"etf":"stock"}function o(r,t){return t&&t!==r?t:""}var s=5e4,u=1e3;export{i as a,e as b,o as c,s as d,u as e};
