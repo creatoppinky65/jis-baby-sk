@@ -1,0 +1,1 @@
+var t=["bar","bar-light","bar-outline","bar-hatch","line","line-dash","line-dot","line-dash-dot","area","step"];function r(e){return e.startsWith("bar")?"bar":"line"}function n(e){return typeof e=="string"&&t.includes(e)}export{t as a,r as b,n as c};

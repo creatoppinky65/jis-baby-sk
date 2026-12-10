@@ -1,1 +1,0 @@
-var r=3,R=12,_=12,n="1280px",s=1e3,i=40,p={settleMs:150,activeOffset:8},E=2,t={dividends:"A",realized:"B",capital:"C",fund:"D"};function T(e,o){return`${t[e]}/${t[o]}`}var A={axis:"item",basis:"period",kind:"bar"};export{r as a,R as b,_ as c,n as d,s as e,i as f,p as g,E as h,t as i,T as j,A as k};
