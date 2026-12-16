@@ -1,0 +1,1 @@
+import{g as n,h as t}from"./chunk-RIE4XX3S.js";function u(r,e){return e?r/e:0}function b(r,e){return t(u(r,e))}function c(r,e){return n(r*e)}function o(r,e){return u(r,e)}function i(r,e){return n(r*e)}function a(r,e){return u(r,e)}export{b as a,c as b,o as c,i as d,a as e};
