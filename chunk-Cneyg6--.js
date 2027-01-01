@@ -1,0 +1,1 @@
+import{Ji as W,So as V,f as q,ls as m}from"./main-JOC5VC24.js";var s=class e{_store=m(W);status=this._store.selectSignal(q.selectStatus);data=this._store.selectSignal(q.selectData);asOfDate=this._store.selectSignal(q.selectHeldAsOfDate);static ɵfac=function(i){return new(i||e)};static ɵprov=V({token:e,factory:e.ɵfac,providedIn:`root`})};export{s as t};
