@@ -1,1 +1,0 @@
-var t=[{path:``,loadComponent:()=>import(`./chunk-CMEQdRP5.js`).then(o=>o.TradesComponent)}];export{t as TRADES_ROUTES};

@@ -1,1 +1,0 @@
-import{Wi as Mn}from"./main-JOC5VC24.js";function n(a,o=[]){return{width:a,maxWidth:Mn.maxWidth,panelClass:[`responsive-dialog`,...o]}}export{n as t};

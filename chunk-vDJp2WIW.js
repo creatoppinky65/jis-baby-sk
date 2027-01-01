@@ -1,1 +1,0 @@
-import{Ai as a,Di as y,Ji as W,So as V,ls as m}from"./main-JOC5VC24.js";var c=class t{_store=m(W);current=this._store.selectSignal(y.selectCurrent);show(i,o,f,m=[]){this._store.dispatch(a.show({kind:i,titleKey:o,messageKey:f,params:m}))}static ɵfac=function(o){return new(o||t)};static ɵprov=V({token:t,factory:t.ɵfac,providedIn:`root`})};export{c as t};

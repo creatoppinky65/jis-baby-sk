@@ -1,1 +1,0 @@
-import{F as ft,Ps as xs,ls as m$1}from"./main-JOC5VC24.js";var m=class n{_i18n=m$1(ft);transform(e){return e==null||e===``?this._i18n.t().common.emptyValue:e}static ɵfac=function(p){return new(p||n)};static ɵpipe=xs({name:`emptyValue`,type:n,pure:!0})};export{m as t};
